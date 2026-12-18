@@ -1,4 +1,4 @@
-PulseHaus is a responsive website that helps visitors choose a marketing service, estimate campaign costs and prepare a project brief. It runs in the browser using HTML, CSS and vanilla JavaScript.
+#PulseHaus is a responsive website that helps visitors choose a marketing service, estimate campaign costs and prepare a project brief. It runs in the browser using HTML, CSS and vanilla JavaScript.
 
 
 
