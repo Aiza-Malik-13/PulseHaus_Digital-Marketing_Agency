@@ -1,0 +1,71 @@
+[hidden]{display:none!important}
+h3{margin:0 0 12px;font-size:clamp(1.6rem,2vw,2rem);line-height:1.1;letter-spacing:-.055em}
+nav{gap:clamp(16px,2vw,36px)}
+.finder,.snippet{background:var(--lilac);padding:clamp(20px,3vw,40px);border-radius:22px}
+.finder{margin-top:36px;max-width:480px}
+#match{margin-top:28px}
+#services details a{display:inline-block;color:var(--violet);font-weight:bold;margin-bottom:24px}
+#services details p{margin-bottom:15px}
+.filters,.switch{display:flex;gap:10px;flex-wrap:wrap;margin:32px 0 20px}
+.filters button,.switch button{border:1px solid #bab2d4;padding:10px 20px;border-radius:30px;font-weight:600}
+.filters button[aria-pressed=true],.switch button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.filters button:hover,.switch button:hover{border-color:var(--violet)}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:42px 0 20px}
+.tiers article{border:1px solid #cfcad9;border-radius:25px;padding:clamp(22px,2.4vw,40px)}
+.tiers article{display:flex;flex-direction:column;align-items:flex-start}
+.tiers article:has([aria-pressed=true]){background:var(--ink);color:white}
+.tiers article:has([aria-pressed=true]) p{color:white}
+.tiers strong{font-size:clamp(1.6rem,2.5vw,2.6rem);letter-spacing:-.06em}
+.tiers ul{list-style:none;padding:18px 0;margin:20px 0;border-top:1px solid #aaa6b366;width:100%;flex:1}
+.tiers li{margin:8px 0;display:flex;gap:10px}
+.tiers li:before{content:'✓';font-weight:bold;color:#8058f2}
+.tiers button{width:100%;background:transparent;border:1px solid currentColor;color:inherit;padding:13px}
+.tiers [aria-pressed=true]{background:var(--lime);color:var(--ink)}
+.cost{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px;background:var(--lilac);border-radius:20px}
+#total b{font-size:1.25rem;letter-spacing:-.04em}
+#planner{background:#f6f4ff}
+.tool{padding-top:32px;border-top:1px solid #d6d0e7;margin-top:32px;align-items:start}
+.tool h2{font-size:clamp(2rem,3vw,3.25rem)}
+.tool form,.tool .results,.snippet,.split>*{min-width:0}
+.tool .results{align-self:start}
+.tool .results h3{margin:22px 0}
+#tagged,#sample,#packageInfo,output div{overflow-wrap:anywhere}
+#tagged{margin-bottom:24px}
+#copied{margin-top:12px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#checks label{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #ded8f3;font-size:1rem;cursor:pointer}
+#checks input{width:20px;height:20px;flex:none;margin:0;accent-color:var(--violet)}
+#checks label:has(:checked){color:#625a75;font-weight:400}
+progress{width:100%;height:18px;accent-color:var(--lime)}
+#week{grid-template-columns:1.25fr 1fr 1fr auto;align-items:end}
+#week input,#week select{height:54px;min-width:0}
+#days{margin:28px 0}
+#days article{display:grid;grid-template-columns:1fr 1fr 3fr 1.5fr;gap:20px;padding:20px 0;align-items:center;border-top:1px solid #d6d0e7;overflow-wrap:anywhere}
+#days span{color:var(--violet);font-weight:bold}
+#days em{padding:0;line-height:1.5;color:#514e60}
+.snippet{background:white;border:1px solid #ddd8ed}
+#sample{margin:28px 0}
+#sample h3{font:1.4rem var(--font);color:#241bb5;letter-spacing:normal;margin:10px 0}
+#sample p{font-size:1rem}
+#count{font-size:.9rem;margin-bottom:26px}
+#packageInfo:not(:empty),#estimate:not(:empty){padding:20px;border-radius:16px;background:white}
+#packageInfo button{display:block;color:var(--violet);text-decoration:underline;margin-top:10px}
+@media(max-width:1000px){
+.cost{flex-wrap:wrap}
+#week{grid-template-columns:1fr 1fr}
+.tiers{gap:10px}
+.tiers article{padding:18px}
+}
+@media(max-width:760px){
+.tiers,.pair,#week{grid-template-columns:100%}
+.cost{align-items:stretch;flex-direction:column;padding:20px}
+.tiers article{padding:24px}
+.tiers p{margin-bottom:16px}
+.filters,.switch{gap:7px}
+.filters button,.switch button{font-size:.9rem;padding:10px 13px}
+#days article{grid-template-columns:1fr 1fr;gap:10px}
+#days div,#days em{grid-column:1/-1}
+#days span{text-align:right}
+#brief .btn{width:100%}
+#calc label{display:flex;flex-direction:column;justify-content:space-between}
+}
